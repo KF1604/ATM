@@ -2,7 +2,7 @@
 
 ---
 
-## 📌 Loyiha haqida (O‘zbekcha)
+## 📌 Loyiha haqida
 
 Bu loyiha PDP Academy Foundation kursida C++ bo‘yicha qilingan **birinchi katta loyiham** hisoblanadi.
 Console asosida ishlaydigan oddiy ATM (bankomat) tizimi.
@@ -60,14 +60,14 @@ Madaminbek — PDP Academy Foundation
 
 ---
 
-## 📌 About the Project (English)
+## 📌 About the Project
 
 This project is my **first major C++ project**, developed during the PDP Academy Foundation course.
 A simple console-based ATM simulation where users enter a PIN and perform basic banking operations.
 
 ---
 
-## 🚀 Features (English)
+## 🚀 Features
 
 * 🔐 PIN login with 3 attempts
 * 💰 Check balance
