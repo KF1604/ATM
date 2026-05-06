@@ -12,7 +12,7 @@ int main() {
     chooseLangLabel:
     cout << "\t\t\t\t\t***********************************************" << endl;
     cout << "\t\t\t\t\t*                                             *" << endl;
-    cout << "\t\t\t\t\t*    HAMKORBANK BANKOMATIGA XUSH KELIBSIZ!    *" << endl;
+    cout << "\t\t\t\t\t*    MADAMINBEK BANKOMATIGA XUSH KELIBSIZ!    *" << endl;
     cout << "\t\t\t\t\t*                                             *" << endl;
     cout << "\t\t\t\t\t***********************************************" << endl;
     cout << "" << endl;
