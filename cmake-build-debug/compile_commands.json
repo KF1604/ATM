@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/Users/Madaminbek/CLionProjects/ATM/cmake-build-debug",
+  "command": "C:\\Users\\MADAMI~1\\AppData\\Local\\Programs\\CLION2~1.1\\bin\\mingw\\bin\\G__~1.EXE -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\ATM.dir\\main.cpp.obj -c C:\\Users\\Madaminbek\\CLionProjects\\ATM\\main.cpp",
+  "file": "C:/Users/Madaminbek/CLionProjects/ATM/main.cpp",
+  "output": "C:/Users/Madaminbek/CLionProjects/ATM/cmake-build-debug/CMakeFiles/ATM.dir/main.cpp.obj"
+}
+]
