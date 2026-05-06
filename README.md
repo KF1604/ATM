@@ -10,7 +10,7 @@ Foydalanuvchi PIN kiritadi va asosiy bank amallarini bajaradi.
 
 ---
 
-## 🚀 Imkoniyatlar (O‘zbekcha)
+## 🚀 Imkoniyatlar
 
 * 🔐 PIN orqali kirish (3 urinish)
 * 💰 Balansni tekshirish
